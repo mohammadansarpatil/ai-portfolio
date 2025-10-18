@@ -1,0 +1,23 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models (you’ll keep local; add sample pointers in README)
+data/
+models/
+
+# Mac junk
+.DS_Store
+
+# VSCode (optional)
+.vscode/
+EOF
